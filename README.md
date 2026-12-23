@@ -1,1 +1,49 @@
-# velora-updates
+# Velora OS updates
+
+Velora OS is its own operating system for normal PCs, written from scratch: the kernel, the
+desktop and the apps. This repository holds its releases and update files. The source code is
+not public.
+
+![The Velora desktop with widgets](images/desktop.jpg)
+
+## Where it stands
+
+Velora is an early beta. It has started from a USB stick on a real desktop PC (Ryzen 5 5600,
+RTX 4060). Most testing still happens in an emulator, so expect rough edges.
+
+**What's in it**
+
+- A desktop with windows, a dock, widgets, your own wallpaper and light or dark mode
+- Files, Notes, Terminal, Browser, Music, Calculator, Clock, Settings and a small app store
+- Velora AI, which can open apps, use the screen and search the web with your own API key
+- Velora Shield, which checks files and programs
+- Some Windows programs and older games
+
+**What doesn't work yet**
+
+- Wi-Fi. Use a network cable.
+- Graphics card drivers. The screen works, but 3D games that need the card don't.
+- Newer Windows games, and online games with anti-cheat
+- Many modern websites
+
+![Velora AI using the Settings app](images/velora-ai.jpg)
+
+## Releases
+
+New versions show up under
+[Releases](https://github.com/veloralol/velora-updates/releases), with what changed in each one.
+There is no public download yet.
+
+## How updates work
+
+Velora looks at `manifest.txt` in this repository, tells you when there is a new version, and
+waits for you to install it in Settings > Velora Update.
+
+The list is signed. Velora checks the signature and every file before it installs anything, and
+refuses files that were changed. The version you had stays on the disk, so you can go back.
+
+## Follow along
+
+TikTok: [@getveloraos](https://www.tiktok.com/@getveloraos)
+
+© Velora OS. All rights reserved.
