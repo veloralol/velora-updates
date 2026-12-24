@@ -1,5 +1,5 @@
 velora-update 1
-version=0.9.7
-notes=AMD crash fixed, Shield checks every file, and Velora AI knows your PC's real numbers
-system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.7/velora-0.9.7.elf 10917960 97218bc1004b3501b15c9bbd56995479e9f4b482d2b5c325bec387771a13c440
-signature=ad91e5c6c533581c0ccbffdb9b69811ce5a08b1fe2762b63844675dba44e32c1bda5a0408cedd43a57c6826b0f1e0676d3b1d9b297ac06e59067345114412602
+version=0.9.8
+notes=New browser, drag files, updates in the background, and fixes for the stripes and Notes
+system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.8/velora-0.9.8.elf 14147928 df3833e6708878f8d0060d03e1530fb75dce1e9ebbd9e76e5802409795266e17
+signature=7fe7410fa7f380244938492661d6ead33582be703e1226a52514c2162334d4c11bd918ca6268bae3d3076e1bc11da2c49322cb2bedc8ffbb4a975c3c1d65fa0e
