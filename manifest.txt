@@ -1,5 +1,5 @@
 velora-update 1
-version=0.9.10
-notes=Wi-Fi (Realtek RTL8821CE) with networks and passwords in Settings, and a network icon in the top bar.
-system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.10/velora-0.9.10.elf 14448104 7de3cff5c243e874953f1ea46c15f583e1d8a92f1eabea5748eb6c599f0dc0ef
-signature=9551cf3a24f7142e38e6779a26e9f212725b6987baaac06ce0b2e1725c483c0856973477034018673227f89747bb92c8b27ea4d7071e45b9a7dd425798fe3a06
+version=0.9.12
+notes=Several monitors, your monitor's real Hz list, USB headset microphones, faster downloads and browser.
+system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.12/velora-0.9.12.elf 14470928 358901a36577b4cd2f9970baf18ee908a52aa7cf5ef80084e15bbef3688597de
+signature=43b7feae5d6396d87db827fdf294cc8d66ea447ebbf4741ed21d04940351b9bf4038c382b33c3696ca9b975305249386b74a3f5f60bc289ba00bb4a8cc065709
