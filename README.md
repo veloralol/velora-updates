@@ -21,7 +21,7 @@ RTX 4060). Most testing still happens in an emulator, so expect rough edges.
 
 **What doesn't work yet**
 
-- Wi-Fi. Use a network cable.
+- Most Wi-Fi cards. Only the Realtek RTL8821CE works so far. With any other card, use a network cable.
 - Graphics card drivers. The screen works, but 3D games that need the card don't.
 - Newer Windows games, and online games with anti-cheat
 - Some modern websites, and video in the browser
