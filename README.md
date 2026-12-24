@@ -24,7 +24,7 @@ RTX 4060). Most testing still happens in an emulator, so expect rough edges.
 - Wi-Fi. Use a network cable.
 - Graphics card drivers. The screen works, but 3D games that need the card don't.
 - Newer Windows games, and online games with anti-cheat
-- Many modern websites
+- Some modern websites, and video in the browser
 
 ![Velora AI using the Settings app](images/velora-ai.jpg)
 
