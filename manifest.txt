@@ -1,5 +1,5 @@
 velora-update 1
-version=0.9.8
-notes=New browser, drag files, updates in the background, and fixes for the stripes and Notes
-system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.8/velora-0.9.8.elf 14147928 df3833e6708878f8d0060d03e1530fb75dce1e9ebbd9e76e5802409795266e17
-signature=7fe7410fa7f380244938492661d6ead33582be703e1226a52514c2162334d4c11bd918ca6268bae3d3076e1bc11da2c49322cb2bedc8ffbb4a975c3c1d65fa0e
+version=0.9.9
+notes=Fixes the crash on pages that load from many places, for example after accepting cookies. Velora now also noti
+system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.9/velora-0.9.9.elf 14148072 ac8535bcd20805179ad53a5fa9abb14a0a598a6cbd28aa46eb957ee5ab7cd678
+signature=2488fcf9bbb8de0d12f794c8c9e4df28a74224b2af0226790f108022a39e8eb61f9f6416d7e34cd3eb21d1f6050f5a53623a8773d6847d404dc5ff4763d2e70e
