@@ -4,7 +4,7 @@ Velora OS is its own operating system for normal PCs, written from scratch: the 
 desktop and the apps. This repository holds its releases and update files. The source code is
 not public.
 
-**[Join the Discord](https://discord.gg/UVQmsbX2yE)** for news, help and bug reports, or see it in
+**[Join the Discord](https://discord.gg/MFvY7f74P7)** for news, help and bug reports, or see it in
 action on the [website](https://veloraosweb.vercel.app).
 
 ![The Velora desktop with widgets](images/desktop.jpg)
