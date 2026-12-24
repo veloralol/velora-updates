@@ -1,5 +1,5 @@
 velora-update 1
-version=0.9.9
-notes=Fixes the crash on pages that load from many places, for example after accepting cookies. Velora now also noti
-system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.9/velora-0.9.9.elf 14148072 ac8535bcd20805179ad53a5fa9abb14a0a598a6cbd28aa46eb957ee5ab7cd678
-signature=2488fcf9bbb8de0d12f794c8c9e4df28a74224b2af0226790f108022a39e8eb61f9f6416d7e34cd3eb21d1f6050f5a53623a8773d6847d404dc5ff4763d2e70e
+version=0.9.10
+notes=Wi-Fi (Realtek RTL8821CE) with networks and passwords in Settings, and a network icon in the top bar.
+system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.10/velora-0.9.10.elf 14448104 7de3cff5c243e874953f1ea46c15f583e1d8a92f1eabea5748eb6c599f0dc0ef
+signature=9551cf3a24f7142e38e6779a26e9f212725b6987baaac06ce0b2e1725c483c0856973477034018673227f89747bb92c8b27ea4d7071e45b9a7dd425798fe3a06
