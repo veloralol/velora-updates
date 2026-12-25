@@ -1,5 +1,5 @@
 velora-update 1
-version=0.9.15
-notes=More Windows programs, websites as apps, faster Wi-Fi, and lost keys on laptops fixed.
-system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.15/velora-0.9.15.elf 15327968 c8b9acef42c2b79606518a7428f2f38c714e7c152af38e52b62ec66d648d99f2
-signature=367fed43c22308347a32048ce6163e532763dcb1589c6533ff725ddc20e96d301d6d8f8248a368a2d6108540f1a581199666552b2a332992117e02913c91ed03
+version=0.9.16
+notes=Video and typing on websites, a safer NVIDIA test, the Dock menu, app permissions, glass and faster downloads.
+system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.16/velora-0.9.16.elf 16564856 f8dbe66ef5f7f8f0a57a8049b3dcafcdc6fd6b5c77b3429964cdf6d23a632dae
+signature=81ae54df6a1e1f33c35b8d083e7b7bf86cd1236b7fd28f90375ae224c3667ef56bec3057328406c1be0f34e391f0047e2d1a2242397517dea8a144115f990902
