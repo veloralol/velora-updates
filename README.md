@@ -26,6 +26,7 @@ RTX 4060). Most testing still happens in an emulator, so expect rough edges.
 
 - Most Wi-Fi cards. Only the Realtek RTL8821CE works so far. With any other card, use a network cable.
 - Graphics card drivers. The screen works, but 3D games that need the card don't.
+- The NVIDIA test driver (Settings > Devices > Get driver) is paused, because it can freeze the PC. It comes back in a later update.
 - Newer Windows games, and online games with anti-cheat
 - Some modern websites, and video in the browser
 
