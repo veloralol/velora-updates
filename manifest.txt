@@ -1,5 +1,5 @@
 velora-update 1
-version=0.9.14
-notes=Notepad++, 7-Zip, Python and more Windows programs run. Keyboard layouts. Files show their date.
-system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.14/velora-0.9.14.elf 14652200 ccead9f56ec512a7d0f402d4316d1cfc5fe9825162bc1f635cbe2ee1f3fcc953
-signature=6e24680c1992264d14d809ce6107a2393102c7dc50207a04dd0f60047e83a71a3620b1b9de1c7f626538d91481a1d8703cba7576a0598ce238644f6cc35cfc03
+version=0.9.15
+notes=More Windows programs, websites as apps, faster Wi-Fi, and lost keys on laptops fixed.
+system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.15/velora-0.9.15.elf 15327968 c8b9acef42c2b79606518a7428f2f38c714e7c152af38e52b62ec66d648d99f2
+signature=367fed43c22308347a32048ce6163e532763dcb1589c6533ff725ddc20e96d301d6d8f8248a368a2d6108540f1a581199666552b2a332992117e02913c91ed03
