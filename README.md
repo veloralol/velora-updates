@@ -31,11 +31,12 @@ RTX 4060). Most testing still happens in an emulator, so expect rough edges.
 
 ![Velora AI using the Settings app](images/velora-ai.jpg)
 
-## Releases
+## Download
 
-New versions show up under
-[Releases](https://github.com/veloralol/velora-updates/releases), with what changed in each one.
-There is no public download yet.
+The first public beta is out: **[download Velora OS](https://github.com/veloralol/velora-updates/releases/latest)**.
+It runs from a USB stick, so what's on your PC stays as it is. The steps are on the release page.
+
+Velora is made with help from Claude.
 
 ## How updates work
 
