@@ -1,5 +1,5 @@
 velora-update 1
-version=0.9.19
-notes=Many more Windows programs: KeePassXC, ImHex, Double Commander. One title bar where there were two.
-system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.19/velora-0.9.19.elf 19686816 dd0085eada518ec5dfbb80ff73ab431637abee6058f4e6a0b2a754f756962f96
-signature=6ca6677fe622f309778bcd6ab434f1e6cf18242e46c896e2ab6f749bcfedb15380b24384400f35e11670b0f56e01b4e19b679fc7c375c876e624eec84da9c201
+version=0.9.20
+notes=Web apps scroll, load and draw better. Pages show faster. Pin as many apps to the Dock as you like.
+system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.20/velora-0.9.20.elf 19797600 b1bc6dbc6cb87297d5e959d3ce2f65ae6da8dd5ad1d05b97ba803c856289edec
+signature=31303c79e9cf95ec5e2397093d6c71476601fd95f0b207306b6d4f1ddbc61e8a0aa9c379d636a0665fc8221ea6ce7607c68916ab29aaff55871ea07a8bd38609
