@@ -1,5 +1,5 @@
 velora-update 1
-version=0.9.18
-notes=Falling snow, a music visualizer with lyrics, and many more Windows programs: VLC, Audacity, OpenTTD.
-system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.18/velora-0.9.18.elf 19047272 08890ae4af48267e6a3a1a42a2e8a68e9242707c8274cbd1552ba82cf87f8fff
-signature=8f3106de52553664de3f0ac9dc671c460772cee0df4157bbc11047b58dbb45e1e01ccc7837ff4f524838c15fbe2a83b596c82d103459fbc5d6d23b3b9cb65d02
+version=0.9.19
+notes=Many more Windows programs: KeePassXC, ImHex, Double Commander. One title bar where there were two.
+system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.19/velora-0.9.19.elf 19686816 dd0085eada518ec5dfbb80ff73ab431637abee6058f4e6a0b2a754f756962f96
+signature=6ca6677fe622f309778bcd6ab434f1e6cf18242e46c896e2ab6f749bcfedb15380b24384400f35e11670b0f56e01b4e19b679fc7c375c876e624eec84da9c201
