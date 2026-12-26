@@ -1,5 +1,5 @@
 velora-update 1
-version=0.9.17
-notes=Six languages, 32 tabs, cookie pages, MP4, YouTube Music, your own shortcuts, resolution and Dock pins.
-system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.17/velora-0.9.17.elf 17581584 24ad959ea3e1c3b00594c9a1f7b80552fe4730c307b4999f91be0143c94950e5
-signature=d8f00371d387ff3609b4b19a64cab3d8dd8897e8ea3d7f2df015fe68a9066ecb27e846931269ee7392816ecfb5c23f40bd5ceb0443434bbc12e50f446036980b
+version=0.9.18
+notes=Falling snow, a music visualizer with lyrics, and many more Windows programs: VLC, Audacity, OpenTTD.
+system=https://raw.githubusercontent.com/veloralol/velora-updates/main/files/0.9.18/velora-0.9.18.elf 19047272 08890ae4af48267e6a3a1a42a2e8a68e9242707c8274cbd1552ba82cf87f8fff
+signature=8f3106de52553664de3f0ac9dc671c460772cee0df4157bbc11047b58dbb45e1e01ccc7837ff4f524838c15fbe2a83b596c82d103459fbc5d6d23b3b9cb65d02
